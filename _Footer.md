@@ -1,1 +1,1 @@
-香港查询
+[香港公司查询](https://github.com/angl1x1/anglixi/wiki/%E6%97%A5%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%9F%A5%E8%AF%A2)
